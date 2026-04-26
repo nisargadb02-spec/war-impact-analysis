@@ -1,0 +1,201 @@
+country,year,events,fatalities,event_type
+Afghanistan,2017,12066,214,Riots
+Afghanistan,2018,10672,289,Explosions
+Afghanistan,2019,12397,763,Strategic developments
+Afghanistan,2020,14319,230,Protests
+Afghanistan,2021,10461,127,Battles
+Afghanistan,2022,10462,264,Strategic developments
+Afghanistan,2023,14442,753,Strategic developments
+Afghanistan,2024,12660,302,Strategic developments
+Afghanistan,2025,9945,391,Protests
+Afghanistan,2026,12167,623,Battles
+Iraq,2017,11733,779,Protests
+Iraq,2018,11727,396,Explosions
+Iraq,2019,13557,339,Riots
+Iraq,2020,7983,136,Protests
+Iraq,2021,8470,142,Riots
+Iraq,2022,11477,599,Battles
+Iraq,2023,10312,629,Strategic developments
+Iraq,2024,13744,257,Protests
+Iraq,2025,10583,164,Riots
+Iraq,2026,9279,631,Strategic developments
+Syria,2017,18902,667,Explosions
+Syria,2018,13957,827,Battles
+Syria,2019,14815,833,Riots
+Syria,2020,10452,825,Explosions
+Syria,2021,13026,920,Protests
+Syria,2022,14942,440,Riots
+Syria,2023,11252,240,Riots
+Syria,2024,15716,387,Riots
+Syria,2025,12861,760,Battles
+Syria,2026,13765,724,Explosions
+Yemen,2017,8137,496,Explosions
+Yemen,2018,12678,537,Riots
+Yemen,2019,9226,731,Strategic developments
+Yemen,2020,7294,185,Riots
+Yemen,2021,10772,743,Battles
+Yemen,2022,6992,182,Battles
+Yemen,2023,9637,639,Protests
+Yemen,2024,5625,161,Explosions
+Yemen,2025,6793,502,Strategic developments
+Yemen,2026,9615,685,Riots
+Ukraine,2017,4571,255,Protests
+Ukraine,2018,4119,296,Protests
+Ukraine,2019,3890,77,Explosions
+Ukraine,2020,3743,102,Strategic developments
+Ukraine,2021,2805,133,Strategic developments
+Ukraine,2022,3409,136,Strategic developments
+Ukraine,2023,3616,137,Explosions
+Ukraine,2024,4825,385,Explosions
+Ukraine,2025,4256,194,Battles
+Ukraine,2026,2578,162,Battles
+Somalia,2017,3198,172,Protests
+Somalia,2018,2772,143,Protests
+Somalia,2019,2597,95,Protests
+Somalia,2020,3371,158,Strategic developments
+Somalia,2021,3623,254,Battles
+Somalia,2022,3563,205,Battles
+Somalia,2023,2499,144,Strategic developments
+Somalia,2024,2818,176,Riots
+Somalia,2025,3203,57,Protests
+Somalia,2026,3590,75,Battles
+Sudan,2017,11148,794,Riots
+Sudan,2018,11872,926,Explosions
+Sudan,2019,9601,437,Battles
+Sudan,2020,9380,665,Riots
+Sudan,2021,14333,987,Strategic developments
+Sudan,2022,15674,824,Explosions
+Sudan,2023,12152,439,Explosions
+Sudan,2024,14804,706,Strategic developments
+Sudan,2025,13221,982,Strategic developments
+Sudan,2026,10739,351,Battles
+Nigeria,2017,2500,187,Riots
+Nigeria,2018,3049,81,Explosions
+Nigeria,2019,2315,165,Battles
+Nigeria,2020,3061,48,Protests
+Nigeria,2021,1110,74,Strategic developments
+Nigeria,2022,2715,172,Explosions
+Nigeria,2023,2372,133,Strategic developments
+Nigeria,2024,2192,47,Strategic developments
+Nigeria,2025,2374,168,Protests
+Nigeria,2026,1404,108,Strategic developments
+Pakistan,2017,12308,751,Explosions
+Pakistan,2018,13793,826,Protests
+Pakistan,2019,16679,1328,Riots
+Pakistan,2020,11539,469,Strategic developments
+Pakistan,2021,10792,448,Explosions
+Pakistan,2022,11582,297,Riots
+Pakistan,2023,15230,174,Strategic developments
+Pakistan,2024,13720,358,Explosions
+Pakistan,2025,11509,120,Battles
+Pakistan,2026,14195,369,Battles
+India,2017,14867,492,Strategic developments
+India,2018,17409,464,Protests
+India,2019,12536,313,Explosions
+India,2020,13628,826,Strategic developments
+India,2021,13440,676,Explosions
+India,2022,10315,669,Protests
+India,2023,15447,360,Battles
+India,2024,15345,861,Riots
+India,2025,14598,578,Protests
+India,2026,13899,979,Battles
+Turkey,2017,8267,460,Battles
+Turkey,2018,10561,150,Riots
+Turkey,2019,10741,709,Battles
+Turkey,2020,9681,265,Explosions
+Turkey,2021,11160,530,Explosions
+Turkey,2022,12463,492,Riots
+Turkey,2023,15882,673,Battles
+Turkey,2024,11934,489,Strategic developments
+Turkey,2025,12126,204,Strategic developments
+Turkey,2026,11360,778,Battles
+Libya,2017,7916,549,Explosions
+Libya,2018,12777,491,Protests
+Libya,2019,13000,324,Protests
+Libya,2020,19174,1402,Explosions
+Libya,2021,12351,451,Protests
+Libya,2022,13620,389,Protests
+Libya,2023,12756,382,Strategic developments
+Libya,2024,9843,554,Protests
+Libya,2025,15782,328,Riots
+Libya,2026,14777,372,Battles
+DR Congo,2017,11569,711,Battles
+DR Congo,2018,8172,509,Battles
+DR Congo,2019,12791,172,Protests
+DR Congo,2020,7188,324,Strategic developments
+DR Congo,2021,11161,234,Strategic developments
+DR Congo,2022,14365,224,Explosions
+DR Congo,2023,8010,118,Battles
+DR Congo,2024,8857,507,Explosions
+DR Congo,2025,10188,389,Strategic developments
+DR Congo,2026,8983,244,Strategic developments
+Ethiopia,2017,794,42,Protests
+Ethiopia,2018,1166,65,Strategic developments
+Ethiopia,2019,906,42,Riots
+Ethiopia,2020,1260,30,Riots
+Ethiopia,2021,939,25,Protests
+Ethiopia,2022,1507,28,Riots
+Ethiopia,2023,970,40,Battles
+Ethiopia,2024,1076,11,Strategic developments
+Ethiopia,2025,1338,106,Battles
+Ethiopia,2026,867,13,Explosions
+Mali,2017,9187,262,Riots
+Mali,2018,11085,794,Explosions
+Mali,2019,5962,213,Explosions
+Mali,2020,9112,370,Strategic developments
+Mali,2021,9244,547,Strategic developments
+Mali,2022,10162,801,Strategic developments
+Mali,2023,6613,69,Strategic developments
+Mali,2024,6467,200,Battles
+Mali,2025,9705,734,Explosions
+Mali,2026,9309,265,Battles
+Myanmar,2017,13297,647,Riots
+Myanmar,2018,13540,402,Explosions
+Myanmar,2019,10940,658,Explosions
+Myanmar,2020,13251,770,Riots
+Myanmar,2021,13405,608,Riots
+Myanmar,2022,10853,796,Battles
+Myanmar,2023,17388,286,Protests
+Myanmar,2024,13863,943,Battles
+Myanmar,2025,9645,98,Explosions
+Myanmar,2026,14325,782,Riots
+Israel,2017,2533,156,Strategic developments
+Israel,2018,3642,216,Strategic developments
+Israel,2019,3876,41,Battles
+Israel,2020,2630,200,Explosions
+Israel,2021,3753,180,Riots
+Israel,2022,3406,172,Explosions
+Israel,2023,3664,146,Battles
+Israel,2024,4340,137,Battles
+Israel,2025,2992,218,Explosions
+Israel,2026,2672,154,Battles
+Palestine,2017,5174,334,Protests
+Palestine,2018,5267,411,Explosions
+Palestine,2019,6196,463,Explosions
+Palestine,2020,6723,474,Explosions
+Palestine,2021,6642,476,Battles
+Palestine,2022,7335,165,Riots
+Palestine,2023,6310,408,Protests
+Palestine,2024,8123,537,Explosions
+Palestine,2025,5960,170,Battles
+Palestine,2026,9718,357,Battles
+Russia,2017,16389,703,Explosions
+Russia,2018,12069,810,Protests
+Russia,2019,11447,394,Explosions
+Russia,2020,15972,408,Explosions
+Russia,2021,13915,527,Riots
+Russia,2022,16647,1173,Riots
+Russia,2023,15945,551,Strategic developments
+Russia,2024,14354,545,Strategic developments
+Russia,2025,12099,401,Battles
+Russia,2026,10153,183,Riots
+Iran,2017,3119,157,Riots
+Iran,2018,4011,50,Strategic developments
+Iran,2019,3571,144,Riots
+Iran,2020,2571,104,Strategic developments
+Iran,2021,3543,64,Strategic developments
+Iran,2022,3688,85,Battles
+Iran,2023,2819,168,Battles
+Iran,2024,3530,163,Strategic developments
+Iran,2025,3464,201,Explosions
+Iran,2026,2642,93,Battles
